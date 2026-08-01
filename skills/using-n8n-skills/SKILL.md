@@ -64,6 +64,7 @@ Invoke via the Skill tool. Trigger column = when to invoke.
 | `n8n-binary-and-data` | Files, images, attachments. Binary handling patterns, agent-tool boundary, CDN requirement for chat hub |
 | `n8n-data-tables` | Data Tables: schemas, default columns (id/createdAt/updatedAt), no-FK relational design, dedup, the no-JSON-only-primitives rule, the SDK-vs-UI manual-mapping quirk |
 | `n8n-debugging` | Errors, unexpected behavior, "this isn't working". Believe the user, check parameters, fetch n8n source from GitHub |
+| `n8n-remote-control` | Iterating on a workflow from a phone or browser, waiting on a long `test_workflow` / scheduled trigger, or asking about Claude Code Remote Control paired with n8n MCP. Push notifications for turn boundaries, MCP still runs locally, when Remote Control fits n8n vs when it doesn't |
 
 ## n8n MCP tools (compact reference)
 
